@@ -10,6 +10,14 @@
 
 A one-page resume for students and graduates of James Cook University in Townsville, Queensland, applying in software and IT: education, experience, projects and technical skills. Single column, easy to read and friendly to applicant tracking systems. Edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of James Cook University (JCU) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+James Cook University resume template, James Cook University resume, James Cook University CV, JCU resume template, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
